@@ -20,6 +20,7 @@ Examples:
 |Admin	 |aaa			|
 |aaa		 |admin123|
 |bbb		 |abababa	|
+|password|password|
 
 
 @ValidLoginTest @SmokeTest
