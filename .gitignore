@@ -6,3 +6,5 @@ target/
 .settings/
 test-output/
 *.class
+*.exe
+src/test/resource/
